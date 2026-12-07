@@ -13,5 +13,5 @@
 
 
 ---
-⏳ **최종 업데이트:** 2026-12-06 04:26:33 (KST)  
+⏳ **최종 업데이트:** 2026-12-07 04:47:43 (KST)  
 *출처: Federal Reserve Bank of St. Louis (FRED API)*
